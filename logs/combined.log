@@ -28,3 +28,151 @@
 {"level":"info","message":"User admin@jsmastery.com created Successfully","service":"acquisitions-api"}
 {"level":"info","message":"User registered succesfully admin@jsmastery.com","service":"acquisitions-api"}
 {"level":"info","message":"::1 - - [12/Dec/2026:09:36:33 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 104 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisition!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:10:05:28 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"User signed in succesfully admin@jsmastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:10:06:01 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 103 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"User signed out succesfully","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:10:06:30 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 200 29 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:00:46 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:51 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:52 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:53 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:54 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:55 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:55 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:56 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:57 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:58 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:58 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:01:59 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:00 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:00 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:01 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:01 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:02 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:03 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"ip":"::1","level":"warn","message":"Bot request blocked","path":"/health","service":"acquisitions-api","userAgent":"PostmanRuntime/2.19.0"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:02:03 +0000] \"GET /health HTTP/1.1\" 403 68 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:06:41 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:02 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:03 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:04 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:05 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:05 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:06 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:07 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:08 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:08 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:09 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:10 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:10 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:11 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:11 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:12 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:12 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:13 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:13 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:14 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:15 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:15 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:16 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:16 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:17 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:17 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:18 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:18 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:19 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:19 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:20 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:20 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:21 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:22 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:23 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:23 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:24 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:25 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:26 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:26 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:27 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:28 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:28 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:29 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:35 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:36 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:36 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:37 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:38 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:38 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:39 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:40 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:40 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:41 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:41 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:42 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:42 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:43 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:43 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:44 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:07:45 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:50 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:51 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:52 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:53 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:53 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:54 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:54 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:55 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:56 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:57 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:58 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:58 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:59 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:09:59 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:00 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:01 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:01 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:02 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:03 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:03 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:04 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:04 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:05 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:05 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:06 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:06 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:07 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:07 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:08 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:09 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:09 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:10 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:10 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:10 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:11 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:12 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:12 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:13 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:14 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:15 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:16 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:16 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [12/Dec/2026:11:10:17 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
