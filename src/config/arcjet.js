@@ -1,27 +1,19 @@
-import arcjet, {
-    shield,
-    detectBot
-} from "@arcjet/node";
+import arcjet, { shield, detectBot } from '@arcjet/node';
 
 const aj = arcjet({
-    key: process.env.ARCJET_KEY,
+  key: process.env.ARCJET_KEY,
 
-    rules: [
-        shield({
-            mode: "LIVE"
-        }),
+  rules: [
+    shield({
+      mode: 'LIVE',
+    }),
 
-        detectBot({
-            mode: process.env.NODE_ENV === "production"
-                ? "LIVE"
-                : "DRY_RUN",
+    detectBot({
+      mode: process.env.NODE_ENV === 'production' ? 'LIVE' : 'DRY_RUN',
 
-            allow: [
-                "CATEGORY:SEARCH_ENGINE",
-                "CATEGORY:PREVIEW"
-            ]
-        })
-    ]
+      allow: ['CATEGORY:SEARCH_ENGINE', 'CATEGORY:PREVIEW'],
+    }),
+  ],
 });
 
 export default aj;
