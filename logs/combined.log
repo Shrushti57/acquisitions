@@ -286,3 +286,6 @@
 {"ip":"::1","level":"warn","message":"Rate limit exceeded","path":"/","role":"guest","service":"acquisitions-api"}
 {"ip":"::1","level":"warn","message":"Rate limit exceeded","path":"/","role":"guest","service":"acquisitions-api"}
 {"level":"info","message":"::1 - - [12/Dec/2026:11:16:56 +0000] \"GET /api HTTP/1.1\" 429 95 \"-\" \"PostmanRuntime/2.19.0\"","service":"acquisitions-api"}
+{"level":"info","message":"127.0.0.1 - - [12/Dec/2026:17:14:21 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"-\"","service":"acquisitions-api"}
+{"level":"info","message":"127.0.0.1 - - [12/Dec/2026:17:14:21 +0000] \"GET /api HTTP/1.1\" 200 42 \"-\" \"-\"","service":"acquisitions-api"}
+{"level":"info","message":"127.0.0.1 - - [12/Dec/2026:17:14:21 +0000] \"GET /nonexsistent HTTP/1.1\" 404 27 \"-\" \"-\"","service":"acquisitions-api"}
